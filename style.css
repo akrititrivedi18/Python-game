@@ -1,0 +1,86 @@
+html,body{
+  margin:0;
+  background:#020617;
+  overflow:hidden;
+  font-family:system-ui;
+  color:#e5e7eb;
+}
+
+#game{
+  position:fixed;
+  inset:0;
+  z-index:0;
+}
+
+.screen{
+  position:fixed;
+  inset:0;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  background:rgba(2,6,23,.88);
+  z-index:10;
+}
+.screen.active{display:flex}
+
+.card{
+  width:92%;
+  max-width:520px;
+  background:#020617;
+  border-radius:18px;
+  padding:26px;
+  box-shadow:0 0 45px rgba(0,0,0,.8);
+}
+
+p{color:#cbd5f5;line-height:1.6}
+
+input,button{
+  width:100%;
+  padding:12px;
+  margin-top:12px;
+  border:none;
+  border-radius:10px;
+  font-size:15px;
+}
+input{background:#0f172a;color:#e5e7eb}
+
+button{
+  background:#1e293b;
+  color:#e5e7eb;
+  cursor:pointer;
+  transition:.3s;
+}
+button:hover{background:#334155}
+
+.option{margin-top:10px;text-align:left}
+
+.correct{
+  background:#16a34a !important;
+  animation:pulse .4s;
+}
+.wrong{
+  background:#dc2626 !important;
+  animation:shake .35s;
+}
+
+.progress{
+  width:100%;
+  height:14px;
+  background:#0f172a;
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:12px;
+}
+.bar{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#16a34a,#4ade80);
+}
+
+@keyframes pulse{
+  50%{transform:scale(1.08)}
+}
+@keyframes shake{
+  25%{transform:translateX(-5px)}
+  50%{transform:translateX(5px)}
+}

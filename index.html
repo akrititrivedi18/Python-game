@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AXE Python Snake Game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SNAKE CANVAS BACKGROUND -->
+<canvas id="game"></canvas>
+
+<!-- LOGIN SCREEN -->
+<div class="screen active" id="login">
+  <div class="card">
+    <h1>🐍 Python Snake</h1>
+    <p>AXE Learning Engine (Interview-Level)</p>
+    <input id="player" placeholder="Enter your name">
+    <button onclick="playClick(); startGame()">Enter</button>
+  </div>
+</div>
+
+<!-- CONCEPT SCREEN -->
+<div class="screen" id="concept">
+  <div class="card">
+    <div class="progress"><div class="bar" id="bar"></div></div>
+    <h2 id="levelTitle"></h2>
+    <p id="conceptText"></p>
+    <button onclick="playClick(); showQuestion()">Continue</button>
+  </div>
+</div>
+
+<!-- QUESTION SCREEN -->
+<div class="screen" id="question">
+  <div class="card">
+    <h2 id="qText"></h2>
+    <div id="options"></div>
+  </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="clickSound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+<audio id="correctSound" src="https://assets.mixkit.co/active_storage/sfx/2013/2013-preview.mp3"></audio>
+<audio id="wrongSound" src="https://assets.mixkit.co/active_storage/sfx/950/950-preview.mp3"></audio>
+<audio id="bgMusic" loop src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9f3b1bfa78.mp3"></audio>
+
+<script src="game.js"></script>
+</body>
+</html>
+
